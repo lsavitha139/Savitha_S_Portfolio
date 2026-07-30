@@ -1,0 +1,6 @@
+{
+  "name": "Professional Portfolio",
+  "description": "Professional dark mode portfolio for job seekers, featuring a dynamic CV, admin content dashboard, downloadable PDF resume, and active contact inquiries.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
